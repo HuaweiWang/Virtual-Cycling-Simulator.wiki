@@ -7,4 +7,4 @@
  - Wearable exoskeleton can generate the same effect of external force, just as Haptx was conducted.
  - Assistance → Resistance
 
-![](Virtual-Cycling-Simulator/pics/full_body_exok.png)
+![](https://github.com/HuaweiWang/Virtual-Cycling-Simulator/blob/master/pics/full_body_exok.png)
