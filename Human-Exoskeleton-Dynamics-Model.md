@@ -9,10 +9,10 @@
 - Point foot
    - contact point with environment
 - Sympy:
-   - Generate symbolic dynamics equation
-   - Kane’s Method (Fr + Fr* = 0)
+   - generate symbolic dynamics equation
+   - kane’s Method (Fr + Fr* = 0)
 - Pydy:
-   - Generate C code and python interface
+   - generate C code and python interface
 
 =
 
