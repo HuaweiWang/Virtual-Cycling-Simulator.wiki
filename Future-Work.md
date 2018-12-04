@@ -1,0 +1,7 @@
+- Develop more complex human model
+   - Include feet
+- Develop more realistic bicycle model
+   - Add extra parameter: cycling speed
+   - Much less torque needed if the Crank rotation speed is less than cycling speed
+   - Include air drag resistance
+- Apply to hardware
