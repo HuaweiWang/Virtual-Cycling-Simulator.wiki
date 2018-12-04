@@ -8,3 +8,10 @@
  - Assistance → Resistance
 
 ![](https://github.com/HuaweiWang/Virtual-Cycling-Simulator/blob/master/pics/full_body_exok.png)
+
+## Why not only use foot supporter?
+- External force in most motions are applied under feet, but not all.
+- Exoskeleton based simulator can simulate external force on any parts of body
+- For instance, seated leg extension...  
+
+![](https://github.com/HuaweiWang/Virtual-Cycling-Simulator/tree/master/pics)
