@@ -8,6 +8,7 @@
  - Assistance → Resistance
 
 ![](https://github.com/HuaweiWang/Virtual-Cycling-Simulator/blob/master/pics/full_body_exok.png)
+
 [(Haptx full-body haptics system)](https://www.eteknix.com/axonvr-haptic-suit-bring-lifelike-touch-virtual-reality-setting/)
 ## Why not only use foot supporter?
 - External force in most motions are applied under feet, but not all.
