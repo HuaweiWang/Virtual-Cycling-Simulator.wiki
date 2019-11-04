@@ -6,7 +6,7 @@
 ![](https://github.com/HuaweiWang/Virtual-Cycling-Simulator/blob/master/pics/cycling_pic.jpeg)
 
 ## The structure of virtual motion simulator
-- Human model with connected with exoskeleton model
+- Human model connected with exoskeleton model
 - Exoskeleton model connected with bicycle model
 - Exoskeleton transfer the external force environment to joints space
 
